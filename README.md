@@ -19,11 +19,9 @@ Diseño "Estudio Nocturno Premium": Interfaz web inyectada con CSS personalizado
 
 Soberanía del Dato: Tus notas se guardan en una base de datos SQLite local y se exportan como archivos Markdown (.md), el estándar de la industria, 100% compatibles con herramientas como Obsidian o Notion.
 
-🛠️ Stack Tecnológico
-Frontend & Enrutamiento: Python + Streamlit (SPA con CSS custom)
+Stack Tecnológico
+Frontend & Enrutamiento: Python + Streamlit 
 
-Base de Datos: SQLite3 (Local, serverless, latencia cero)
+Base de Datos: SQLite3 
 
 Inteligencia Artificial: API de Groq
-
-Modelos: Whisper V3 (Voz a texto) & Llama 3.1 8B (Análisis semántico)
